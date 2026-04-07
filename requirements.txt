@@ -1,0 +1,8 @@
+langchain
+langchain-groq
+langgraph
+python-dotenv
+typing_extensions
+fastapi
+uvicorn
+sse-starlette
